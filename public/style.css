@@ -1,0 +1,80 @@
+body {
+    font-family: Arial;
+    background: #1c1c1c;
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+/* Box */
+.container {
+    width: 420px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    background: white;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input */
+input[type="text"] {
+    padding: 7px;
+    width: 65%;
+    border: 1px solid #aaa;
+}
+
+/* Add button */
+button {
+    padding: 7px 10px;
+    border: 1px solid #888;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+}
+
+/* Update button */
+.update-btn {
+    background: #50b27c;
+}
+
+/* Hover */
+button:hover {
+    opacity: 0.9;
+}
+
+/* List */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+/* Task item */
+li {
+    border: 1px solid #ccc;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+/* Actions */
+.actions {
+    margin-top: 6px;
+}
+
+/* Delete */
+a {
+    color: #d9534f;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+/* Update input */
+.update-input {
+    width: 55%;
+    padding: 5px;
+    border: 1px solid #aaa;
+}

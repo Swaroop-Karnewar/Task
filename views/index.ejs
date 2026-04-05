@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task App</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>My Tasks</h2>
+
+<form action="/add" method="POST">
+    <input type="text" name="task" placeholder="write task here">
+    <button type="submit">Add</button>
+</form>
+
+<ul>
+    <% tasks.forEach(task => { %>
+        <li>
+            <%= task.name %>
+
+            <div class="actions">
+                <a href="/delete/<%= task._id %>">remove</a>
+
+                <form action="/update/<%= task._id %>" method="POST" style="display:inline;">
+                    <input class="update-input" type="text" name="updatedTask" placeholder="edit">
+                    <button type="submit" class="update-btn">ok</button>
+                </form>
+            </div>
+        </li>
+    <% }) %>
+</ul>
+
+</div>
+
+</body>
+</html>
